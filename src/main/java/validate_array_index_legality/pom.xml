@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.example</groupId>
+        <artifactId>Java</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../../../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>validateArrayIndexLegality</artifactId>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>1/validateArrayIndexLegality1</module>
+        <module>2/validateArrayIndexLegality2</module>
+        <module>3/validateArrayIndexLegality3</module>
+        <module>4/validateArrayIndexLegality4</module>
+        <module>5/validateArrayIndexLegality5</module>
+        <module>6/validateArrayIndexLegality6</module>
+        <module>7/validateArrayIndexLegality7</module>
+        <module>8/validateArrayIndexLegality8</module>
+        <module>9/validateArrayIndexLegality9</module>
+    </modules>
+</project>
+

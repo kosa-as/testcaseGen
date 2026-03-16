@@ -1,0 +1,24 @@
+{
+  "primitive_index_type": [
+    "byte_index_without_bound_check",
+    "short_index_without_bound_check",
+    "int_index_without_bound_check",
+    "char_index_without_bound_check"
+  ],
+  "missing_lower_bound_check": [
+    "validate_upper_only_then_access"
+  ],
+  "missing_upper_bound_check": [
+    "validate_lower_only_then_access"
+  ],
+  "off_by_one_upper_bound": [
+    "index_equal_length_access"
+  ],
+  "check_then_index_mutation": [
+    "validate_then_increment_before_access"
+  ],
+  "mismatched_index_validation_target": [
+    "validate_i_access_j"
+  ]
+}
+
